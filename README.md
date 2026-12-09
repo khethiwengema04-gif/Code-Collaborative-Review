@@ -3,46 +3,47 @@
 
 # CODE COLLABORATIVE
 
-### 1. Introduction
+### Introduction
 
 Code Collaborative is a backend application developed as an introduction to Node.js and backend development. The project uses Node.js, Express.js and TypeScript to manage users, projects, submissions, comments and reviews.
 
-### 2. Project Objectives
+###  Project Objectives
 
 The main objectives were to:
-- Understand the basics of Node.js.
-- Create a backend server using Express.js.
-- Learn how API routes and controllers work.
-- Understand middleware and authentication.
-- Connect a backend application to PostgreSQL.
-- Use TypeScript in backend development.
+ Understand the basics of Node.js.
+ Create a backend server using Express.js.
+ Learn how API routes and controllers work.
+ Understand middleware and authentication.
+ Connect a backend application to PostgreSQL.
+  Use TypeScript in backend development.
 
-### 3. Technologies Used
+###  Technologies Used
 
-- **Node.js:** Runs the backend application.
-- **Express.js:** Creates the server and manages routes.
-- **TypeScript:** Adds types to the code.
+ **Node.js:** Runs the backend application.
+ **Express.js:** Creates the server and manages routes.
+ **TypeScript:** Adds types to the code.
 
 
-### 4. Project Structure
+###  Project Structure
 
 The project is organised into the following folders:
 
-- **Controllers:** Handle requests for users, projects, submissions, comments and reviews.
-- **Routes:** Define the API endpoints.
-- **Services:** Contain reusable functions for application operations.
-- **Middleware:** Handles authentication and protects routes.
-- **Types:** Defines TypeScript types used in the application.
-- **Server.ts:** Starts the Express server and registers the routes.
+ **Controllers:** Handle requests for users, projects, submissions, comments and reviews.
+ **Routes:** Define the API endpoints.
+ **Services:** Contain reusable functions for application operations.
+ **Middleware:** Handles authentication and protects routes.
+  **Types:** Defines TypeScript types used in the application.
+ **Server.ts:** Starts the Express server and registers the routes.
+ **.env**
 
-### 5. Authentication
+###  Authentication
  The authentication middleware checks the user's token before allowing access to protected routes. 
 
-### 6. Server Configuration
+###  Server Configuration
 
 The server is built using Express.js and runs on port 4000 by default. It uses JSON middleware to receive request data and registers the different API routes. It also checks the database connection before starting.
 
-### 7. Running the Application
+###  Running the Application
 
 To run the project:
 
@@ -54,4 +55,4 @@ To run the project:
 6. Run the development command specified in `package.json`.
 
 ## Repository
-
+https://github.com/khethiwengema04-gif/Code-Collaborative-Review.git
